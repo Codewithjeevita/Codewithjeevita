@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hi, I'm Jeevita Jadhav!
 
-<!--
-**Codewithjeevita/Codewithjeevita** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student | 💻 Python Learner | 🚀 Future Developer  
 
-Here are some ideas to get you started:
+## 🌱 Currently Learning
+- Python  
+- Data Structures  
+- Git & GitHub  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- Python  
+- HTML (basic)  
+
+## 📌 Featured Projects
+I have built many mini projects to improve my coding skill
+- 🏦 ATM Project  
+- 🤖 AI Chatbot  
+- 📒 Contact Book  
+- 🎓 Student Management System  
+- 📝 To-Do List App  
+
+## 📫 Connect with Me
+- GitHub: https://github.com/Codewithjeevita  
+
+✨ "Learning step by step and growing every day!"

@@ -1,23 +1,14 @@
 # 👋 Hi, I'm Jeevita Jadhav!
 
-🎓 Student | 💻 Python Learner | 🚀 Future Developer  
-
-## 🌱 Currently Learning
-- Python  
-- Data Structures  
-- Git & GitHub  
+🎓 Student  
 
 ## 🛠️ Skills
-- Python  
+- Python
+- numpy
+- pandas
+- matplotlib
+- seaborn
 - HTML (basic)  
-
-## 📌 Featured Projects
-I have built many mini projects to improve my coding skill
-- 🏦 ATM Project  
-- 🤖 AI Chatbot  
-- 📒 Contact Book  
-- 🎓 Student Management System  
-- 📝 To-Do List App  
 
 ## 📫 Connect with Me
 - GitHub: https://github.com/Codewithjeevita  
